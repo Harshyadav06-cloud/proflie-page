@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: whitesmoke;
+}
+
+body {
+    height: 100vh;
+    /* Exact background gradient - image se liya */
+    background: linear-gradient(135deg,
+            #c8d8e8 0%,
+            /* top-left: soft light blue-gray */
+            #e8d5b0 15%,
+            /* top: warm peach/gold */
+            #d4c5d8 30%,
+            /* center-top: soft lavender */
+            #a8c4e0 45%,
+            /* center: medium blue */
+            #5a8fd4 60%,
+            /* center-right: royal blue */
+            #2a5bb8 75%,
+            /* bottom-right: deep blue */
+            #1a3d99 90%,
+            /* bottom: darker blue */
+            #0d2680 100%
+            /* bottom-right corner: navy blue */
+        )
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 10%;
+    align-items: center;
+    justify-content: center;
+}
+
+.card1 {
+    height: auto;
+    width: 300px;
+    border: 0.5px solid gainsboro;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 20px 32px rgba(0, 0, 0, 0.2),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.20);
+    @supports not (backdrop-filter: blur(1px)) background: rgba(255, 255, 255, 0.16);
+}
+
+.step1 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30%;
+    margin-top: 7px;
+    background-color: #80808075;
+    height: 90px;
+    width: 90px;
+    border: 0.5px solid gainsboro;
+    border-radius: 50%;
+}
+
+.ani {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.ani img {
+    background-color: white;
+    border-radius: 60%;
+}
+
+.text {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.letter {
+    text-align: center;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin-top: 20px;
+    margin-left: 13px;
+    gap: 8px;
+}
+
+.card2 {
+    height: 90px;
+    width: 31%;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: linear-gradient(135deg, #8b8fe8, #6066d4);
+    border-radius: 16px;
+    box-shadow:
+        0 6px 16px rgba(58, 62, 150, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card3{
+        height: 90px;
+    width: 32%;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: linear-gradient(135deg, #8b8fe8, #6066d4);
+    border-radius: 16px;
+    box-shadow:
+        0 6px 16px rgba(58, 62, 150, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.text1 {
+    align-items: center;
+    margin-top: 25px;
+}
+
+.text1 p {
+    margin-bottom: 0px;
+}
+
+.text1 h4 {
+    margin-top: 0px;
+}
+
+.card4 {
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin-top: 10px;
+    margin-left: 15px;
+    gap: 10px;
+}
+
+.card5 {
+    height: 90px;
+    width: 48%;
+    border-radius: 10px;
+    text-align: center;
+    padding: 14px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: linear-gradient(135deg, #8b8fe8, #6066d4);
+    border-radius: 16px;
+    box-shadow:
+        0 6px 16px rgba(58, 62, 150, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.2);
+
+}
+
+.im {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+
+
+.card5 span {
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.button {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.button img {
+    position: absolute;
+    left: 56px;
+    top: 420px;
+
+}
+
+.button button {
+    border-radius: 60px;
+    text-align: center;
+    color: black;
+    border: 0.5px solid gainsboro;
+    background-color: white;
+    height: 50px;
+    width: 250px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    font-size: 20px;
+}
